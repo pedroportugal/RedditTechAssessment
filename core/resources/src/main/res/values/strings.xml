@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Rick &amp; Morty Characters</string>
+    <string name="btn_retry">Retry</string>
+    <string name="go_website">Go to Website</string>
+    <string name="item_details">Details</string>
+    <string name="msg_failed_load">Failed to load data. Please try again later</string>
+    <string name="msg_no_network">No network. Please try again later</string>
+
+    <string name="species">Species:</string>
+    <string name="status">Status:</string>
+    <string name="gender">Gender:</string>
+    <string name="origin">Origin:</string>
+    <string name="location">Location:</string>
+    <string name="episodes">episodes</string>
+</resources>

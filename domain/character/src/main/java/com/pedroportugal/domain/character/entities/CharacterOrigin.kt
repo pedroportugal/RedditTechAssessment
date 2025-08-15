@@ -1,0 +1,16 @@
+package com.pedroportugal.domain.character.entities
+
+import com.squareup.moshi.Json
+import com.squareup.moshi.JsonClass
+import java.io.Serializable
+
+@JsonClass(generateAdapter = true)
+data class CharacterOrigin(
+
+    @Json(name = "name")
+    val name: String,
+
+    @Json(name = "url")
+    val url: String,
+
+): Serializable
