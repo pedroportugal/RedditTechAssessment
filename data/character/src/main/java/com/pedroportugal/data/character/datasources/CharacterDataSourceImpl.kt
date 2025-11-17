@@ -10,5 +10,5 @@ internal class CharacterDataSourceImpl @Inject constructor(
     private val api: CharacterApi
 ) : CharacterDataSource {
 
-    override suspend fun getAll(page: Int) = api.getUsers(page)
+    override suspend fun getAll(page: Int) = api.getCharacters(page)
 }

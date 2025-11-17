@@ -8,5 +8,5 @@ import retrofit2.http.Query
 interface CharacterApi {
 
     @GET("character")
-    suspend fun getUsers(@Query("page") page: Int): Response<GetCharactersResponse>
+    suspend fun getCharacters(@Query("page") page: Int): Response<GetCharactersResponse>
 }
